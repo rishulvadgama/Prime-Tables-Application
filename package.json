@@ -9,5 +9,6 @@
     "coverage": "node --test --experimental-test-coverage"
   },
   "author": "Rishul Vadgama",
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "type": "module"
 }
