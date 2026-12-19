@@ -1,0 +1,13 @@
+{
+  "name": "prime-tables",
+  "version": "1.0.0",
+  "description": "A prime number multiplication table generator",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage"
+  },
+  "author": "Rishul Vadgama",
+  "license": "UNLICENSED"
+}
