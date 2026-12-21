@@ -22,12 +22,10 @@ export function generateMultiplicationTable(primeNumbers) {
     return table;
 }
 
-export function formatTable(table) {
+export function printTable(table) {
     const lastRow = table[table.length - 1];
     const largestNumber = lastRow[lastRow.length - 1];
     const columnWidth = String(largestNumber).length + 2;
-
-    const formattedTable = [];
 
     for (const row of table) {
         const formattedRow = [];
@@ -39,8 +37,6 @@ export function formatTable(table) {
             formattedRow.push(paddedValue);
         }
 
-        formattedTable.push(formattedRow);
+        console.log(formattedRow.join("|"));
     }
-
-    return formattedTable.join("\n");
 }
