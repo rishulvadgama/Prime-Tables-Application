@@ -5,6 +5,11 @@ import { generateMultiplicationTable, printTable } from "./multiplicationTable.j
 
 import { styleText } from "node:util";
 
+/**
+ * Runs the interactive prime-table application repeatedly.
+ *
+ * @returns {Promise<void>}
+ */
 async function main() {
     while(true) {
         console.log(styleText(["bold", "cyan"], "\nPrime Tables Application\n"));
@@ -18,8 +23,8 @@ async function main() {
             continue;
         }
 
+        // Generate the requested primes and use them for both table axes.
         const primeNumbersList = generatePrimes(numberOfPrimes);
-
         const table = generateMultiplicationTable(primeNumbersList);
 
         console.log(styleText("green", "\nTable Generated Successfully.\n"))
